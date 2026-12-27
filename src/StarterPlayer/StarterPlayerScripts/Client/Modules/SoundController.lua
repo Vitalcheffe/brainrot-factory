@@ -1,5 +1,5 @@
 --[[
-        Cash Factory Tycoon - Client sound controller (ModuleScript)
+        Brainrot Factory - Client sound controller (ModuleScript)
         Fire-and-forget SFX using built-in rbxasset sounds only (no uploads).
 ]]
 
@@ -11,8 +11,8 @@ local Util = require(ReplicatedStorage:WaitForChild("Shared"):WaitForChild("Util
 local SoundController = {}
 
 local SOUNDS = {
-        purchase = "rbxasset://sounds/electronicpingshort.wav",
-        claim = "rbxasset://sounds/swoosh.wav",
+        buy = "rbxasset://sounds/electronicpingshort.wav",
+        steal = "rbxasset://sounds/swoosh.wav",
         rebirth = "rbxasset://sounds/victory.wav",
 }
 
@@ -26,7 +26,7 @@ function SoundController.Play(name)
                 return
         end
         local sound = Util.Make("Sound", {
-                Name = "CashFactorySFX_" .. name,
+                Name = "BrainrotFactorySFX_" .. name,
                 SoundId = id,
                 Volume = 0.5,
                 PlaybackSpeed = 1,
